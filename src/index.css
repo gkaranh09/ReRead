@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "eco-exchange";
+  default: true;
+  --color-base-100: #F5F5DC;
+  --color-base-200: #EBEBD2;
+  --color-base-300: #E0E0C8;
+  --color-base-content: #1f2937;
+  --color-primary: #15803D;
+  --color-primary-content: #ffffff;
+  --color-secondary: #C2410C;
+  --color-secondary-content: #ffffff;
+}
+
+@theme {
+  --color-card: #FFFFFF;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-base-100);
+    color: var(--color-base-content);
+  }
+}
